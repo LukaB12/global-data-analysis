@@ -1,0 +1,27 @@
+# ==================================
+# 1. VIRTUAL ENVIRONMENT FILES
+# ==================================
+.venv/
+env/
+
+# ==================================
+# 2. GENERATED/TEMPORARY FILES
+# ==================================
+__pycache__/
+*.pyc
+*.egg-info/
+.idea/
+*.iml
+.ipynb_checkpoints/
+*.log
+
+# ==================================
+# 3. DATA (Selective Ignoring)
+# ==================================
+data/raw/
+
+# ==================================
+# 4. SYSTEM FILES (OS Specific)
+# ==================================
+.DS_Store
+Thumbs.db
